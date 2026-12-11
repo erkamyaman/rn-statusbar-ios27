@@ -7,6 +7,9 @@ Minimal React Native 0.87.1 app reproducing it. `App.tsx` calls
 - iOS 27 simulator: they stay black, and UIKit logs
   `-[UIApplication setStatusBarStyle:animated:] API has been deprecated and is a no-op on 27.0 and later.`
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## Run
 
 ```sh
